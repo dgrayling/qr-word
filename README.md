@@ -16,3 +16,7 @@ Download `qr` from the [latest release](../../releases/latest), or build it:
 ```sh
 cargo install --path .
 ```
+
+## License
+
+Copyright © 2026 Daniel Grayling. All rights reserved. This is proprietary software: see [LICENSE](LICENSE). It is provided as is, without warranty, and the author accepts no liability for its use.
